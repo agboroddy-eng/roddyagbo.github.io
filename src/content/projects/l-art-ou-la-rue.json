@@ -5,7 +5,8 @@
   },
   "slug": "l-art-ou-la-rue",
   "categories": [
-    "Animation 2D",
+    "Animation",
+    "Direction de production",
     "Storyboard & Visual Development"
   ],
   "type": "film",
@@ -21,13 +22,13 @@
     "fr": "À Cotonou, Kodjo, 16 ans, est le cerveau des 3K, un petit groupe de cambrioleurs. Son talent inné pour le dessin, il le met au service de leurs casses en traçant plans et repérages. Sa famille, ce sont Kora et Kamal, ses frères de galère, unis par une devise sans concession : « On tombe ensemble, on se relève ensemble. » Après un casse qui a failli mal tourner, Kodjo croise Akila, une street-artiste passionnée et inspirante en train de peindre une fresque monumentale. Pour la première fois, il se reconnaît dans une œuvre et dans quelqu'un. Cette rencontre ébranle ses certitudes et l'oblige à un choix décisif : rester fidèle à ses frères de galère, ou emprunter une nouvelle voie, guidée par l'art."
   },
   "role": {
-    "en": "Co-director on this animated short film developed within Incub'IMA (Sèmè City & Gobelins Paris), with a dual focus on production management and 2D animation craft:\n\n1. Production Manager & Kitsu Pipeline Lead: Setup and daily administration of the production pipeline on Kitsu (CGWire). Tracking all 99 shots across every stage (storyboard, layout, 2D animation, clean-up, compositing), centralizing assets, balancing team workload, and coordinating milestone reviews with Sèmè City and Gobelins Paris.\n\n2. Storyboard, Layout, 2D Animation, Clean-up & Compositing: Active artistic contribution to the collective storyboard, background layouts, 2D character animation, clean-up, and final compositing.",
-    "fr": "Co-réalisateur de ce court métrage d'animation développé au sein d'Incub'IMA (Sèmè City & Gobelins Paris), avec une double responsabilité centrée sur la gestion de production et la fabrication 2D :\n\n1. Chargé de production & Gestion du pipeline Kitsu : Déploiement et administration quotidienne du pipeline sur Kitsu (CGWire). Suivi des 99 plans à chaque étape (storyboard, layout, animation 2D, clean-up, compositing), centralisation des assets, suivi du calendrier et coordination des revues d'étape avec Sèmè City et les Gobelins Paris.\n\n2. Storyboard, Layout, Animation 2D, Clean-up & Compositing : Contribution artistique directe au storyboard collectif, au layout, à l'animation 2D des personnages, au clean-up et au compositing final."
+    "en": "Dual strategic responsibility on this flagship animated production developed within Incub'IMA (Sèmè City & Gobelins Paris):\n\n1. Production Manager & Kitsu Pipeline Architect: Complete setup and daily management of the production workflow on Kitsu (CGWire). Tracking all shots and sequences across every milestone (animatic, layout, rough animation, clean-up, coloring), centralizing the asset library (characters, Cotonou backgrounds, props), dispatching tasks across the 6-person team, and coordinating delivery reviews for Gobelins Paris and Sèmè City.\n\n2. Storyboard, Layout & 2D Animation Artist: Active contribution to the technical breakdown, animatic staging, background layouts, and rough character animation on key narrative sequences.",
+    "fr": "Double responsabilité stratégique sur cette production majeure développée au sein d'Incub'IMA (Sèmè City & Gobelins Paris) :\n\n1. Chargé de Production & Gestion du Pipeline Kitsu : Déploiement et administration quotidienne du pipeline de production sur le logiciel Kitsu (CGWire). Suivi des plans/séquences (animatique, layout, animation rough, clean-up, colorisation), gestion centralisée de la banque d'assets (personnages, décors de Cotonou, accessoires), dispatch des tâches au sein de l'équipe (6 artistes), suivi du calendrier et respect des jalons d'évaluation Gobelins Paris et Sèmè City.\n\n2. Artiste Storyboard, Layout & Animation 2D : Contribution active au découpage technique, à la mise en scène de l'animatique, aux layouts de décors et à l'animation rough de séquences clés du court métrage."
   },
   "specs": {
     "duration": {
-      "en": "8 min 17 s (8:17)",
-      "fr": "8 min 17 s (8:17)"
+      "en": "8 min 33 s",
+      "fr": "8 min 33 s"
     },
     "technique": {
       "en": "Traditional 2D Digital Animation",
@@ -53,10 +54,6 @@
     "program": {
       "en": "Incub'IMA (Sèmè City & Gobelins Paris)",
       "fr": "Incub'IMA (Sèmè City & Gobelins Paris)"
-    },
-    "plans": {
-      "en": "99 shots",
-      "fr": "99 plans"
     }
   },
   "kitsu": {
@@ -65,8 +62,8 @@
       "fr": "Pipeline de Production & Suivi d'Équipe sur Kitsu"
     },
     "intro": {
-      "en": "As Production Manager, I structured and led the entire digital pipeline on Kitsu (CGWire), the industry-standard production management platform. From sequence breakdowns to delivery milestones with Sèmè City and Gobelins Paris, this rigorous framework ensured artistic coherence, deadline discipline, and seamless collaboration across the six co-directors and artists.",
-      "fr": "En tant que chargé de production, j'ai structuré et piloté l'ensemble de la fabrication du film sur Kitsu (CGWire), plateforme de référence pour les studios d'animation. Du découpage des séquences jusqu'aux revues d'étape avec Sèmè City et les Gobelins Paris, ce cadre méthodologique a garanti la fluidité du travail d'équipe, le respect des délais et la cohérence artistique des 99 plans."
+      "en": "As Production Manager, I structured and led the entire digital pipeline on Kitsu (CGWire), the industry-standard production management platform. From sequence breakdowns to delivery milestones with Sèmè City and Gobelins Paris, this rigorous framework ensured artistic coherence, deadline discipline, and seamless collaboration across our 6-artist team.",
+      "fr": "En tant que chargé de production, j'ai structuré et piloté l'ensemble de la fabrication du film sur Kitsu (CGWire), plateforme de référence pour les studios d'animation. Du découpage des séquences jusqu'aux revues d'étape avec Sèmè City et les Gobelins Paris, ce cadre méthodologique a garanti la fluidité du travail d'équipe, le respect des délais et la cohérence artistique."
     },
     "items": [
       {
@@ -76,8 +73,8 @@
           "fr": "Suivi des Plans & Validation"
         },
         "title": {
-          "en": "Shot Tracking & Task Status (99 Shots)",
-          "fr": "Suivi séquentiel des 99 plans"
+          "en": "Shot Tracking & Task Status",
+          "fr": "Suivi séquentiel des plans"
         },
         "description": {
           "en": "Granular shot progression across all production stages: Animatic, Background Layout, Rough Animation, Clean-up, and Color. Instant review status (Approved, In Progress, Retake, WFA) with director notes and artist assignments.",
@@ -125,60 +122,72 @@
       "fr": "Storyboard & Color Script Narratif"
     },
     "intro": {
-      "en": "Selected storyboard and color script boards and animatic breakdown illustrating the visual transformation of the film. The chromatic progression moves intentionally from cold, muted blue tones during nocturnal alley break-ins to warm, luminous saturation when Kodjo encounters Akila's vibrant street mural.",
-      "fr": "Planches de storyboard et color script et découpage en animatique illustrant l'évolution narrative et chromatique du film. La progression visuelle glisse délibérément des teintes froides et bleutées des cambriolages nocturnes vers la chaleur lumineuse et solaire de la fresque d'Akila."
+      "en": "Complete 36-frame color board and animatic breakdown illustrating the visual transformation of the film. The chromatic progression moves intentionally from cold, muted blue tones during nocturnal alley break-ins to warm, luminous saturation when Kodjo encounters Akila's vibrant street mural.",
+      "fr": "Planche complète des 36 plans et découpage en animatique illustrant l'évolution narrative et chromatique du film. La progression visuelle glisse délibérément des teintes froides et bleutées des cambriolages nocturnes vers la chaleur lumineuse et solaire de la fresque d'Akila."
     },
     "image": "/images/projects/l-art-ou-la-rue/storyboard-board.webp",
     "details": {
-      "en": "Technique: Digital Storyboard & Color Script (16:9 widescreen ratio, selected key scenes).",
-      "fr": "Technique : Storyboard numérique et color script (format panoramique 16:9, scènes clés sélectionnées)."
+      "en": "Technique: Digital Storyboard & Color Script (16:9 widescreen ratio, 36 key sequences).",
+      "fr": "Technique : Storyboard numérique et color script (format panoramique 16:9, 36 plans clés)."
     }
   },
   "decorsSection": {
     "title": {
       "en": "Iconic Backgrounds & Cotonou Urban Atmosphere",
-      "fr": "Trois Décors Emblématiques & Ambiance de Cotonou"
+      "fr": "Décors Emblématiques & Ambiance de Cotonou"
     },
     "intro": {
-      "en": "Far from generic folklore, the visual universe of 'L'art ou la rue' captures the living pulse of contemporary Cotonou — from secretive night alleys to sun-drenched avenues and sprawling urban crossroads.",
-      "fr": "Loin de tout folklore conventionnel, l'univers visuel de « L'art ou la rue » capte l'énergie brute et vivante de Cotonou aujourd'hui — entre ruelles secrètes de nuit, terre rouge et grands murs urbains baignés de soleil."
+      "en": "Far from generic folklore, the visual universe of 'L'art ou la rue' captures the living pulse of contemporary Cotonou — from Haie Vive residences and the Place de l'Amazone to the Topka bridges and the OCBN wall mural.",
+      "fr": "Loin de tout folklore conventionnel, l'univers visuel de « L'art ou la rue » ancre l'histoire dans des lieux emblématiques de Cotonou — des maisons de la Haie Vive à la place de l'Amazone, en passant par les ponts de Topka et le mur de l'OCBN."
     },
     "items": [
       {
-        "id": "decor-nuit",
+        "id": "decor-seq03-plan001",
         "title": {
-          "en": "1. The Night Alleyway (The 3K Heist)",
-          "fr": "1. La ruelle de nuit & le casse des 3K"
+          "en": "1. Haie Vive House Background (SEQ03 / PLAN001)",
+          "fr": "1. Décor de la maison (Haie Vive — SEQ03 / PLAN001)"
         },
         "description": {
-          "en": "Atmospheric, tense nocturnal setting where Kodjo, Kora, and Kamal execute their masked break-ins beneath deep shadows and dim sodium streetlamps.",
-          "fr": "Ambiance nocturne sous haute tension, jeux d'ombres et lumières blafardes des venelles de Cotonou où les 3K opèrent masqués pour leurs casses."
+          "en": "House background inspired by the residential architecture of Haie Vive in Cotonou.",
+          "fr": "Décor de la maison inspiré des maisons de la Haie Vive."
         },
-        "image": "/images/projects/l-art-ou-la-rue/decor-cotonou-nuit.webp"
+        "image": "/images/projects/l-art-ou-la-rue/DECOR_SEQ03_PLAN001.png"
       },
       {
-        "id": "decor-fresque",
+        "id": "decor-seq05-plan001",
         "title": {
-          "en": "2. Akila's Monumental Mural ('Nudidé')",
-          "fr": "2. Le mur de la fresque monumentale (« Nudidé »)"
+          "en": "2. Place de l'Amazone (SEQ05 / PLAN001)",
+          "fr": "2. La place de l'Amazone (SEQ05 / PLAN001)"
         },
         "description": {
-          "en": "The spiritual and dramatic core of the film: an imposing open-air wall bursting with color where Kodjo witnesses street art in the making and discovers his true calling as a creator.",
-          "fr": "Le cœur émotionnel et narratif du court métrage : un immense pan de mur en plein air où Kodjo découvre le street art d'Akila et s'éveille à sa véritable vocation de créateur."
+          "en": "Iconic Cotonou landmark featuring the Place de l'Amazone.",
+          "fr": "La place de l'Amazone."
         },
-        "image": "/images/projects/l-art-ou-la-rue/decor-fresque-akila.webp"
+        "image": "/images/projects/l-art-ou-la-rue/DECOR_SEQ05_PLAN001.png"
       },
       {
-        "id": "decor-aerien",
+        "id": "decor-seq08-plan001",
         "title": {
-          "en": "3. Cotonou Crossroads & Rooftop Horizon",
-          "fr": "3. Le carrefour et l'horizon urbain de Cotonou"
+          "en": "3. Aerial View of Topka Bridges (SEQ08 / PLAN001)",
+          "fr": "3. Vue aérienne des ponts de Topka (SEQ08 / PLAN001)"
         },
         "description": {
-          "en": "Sweeping panoramic perspective over Cotonou at dusk, showcasing zinc roofs, red laterite dirt roads, and the vibrant tempo of West African youth.",
-          "fr": "Vue panoramique sur Cotonou au couchant, ses toitures de zinc, ses pistes de latérite rouge et la cadence trépidante de la jeunesse urbaine ouest-africaine."
+          "en": "Aerial view of the Topka bridges in Cotonou.",
+          "fr": "Vue aérienne des ponts de Topka."
         },
-        "image": "/images/projects/l-art-ou-la-rue/decor-ville-aerien.webp"
+        "image": "/images/projects/l-art-ou-la-rue/DECOR_SEQ08_PLAN001.png"
+      },
+      {
+        "id": "decor-seq09-plan001",
+        "title": {
+          "en": "4. Kodjo & Akila Mural on the OCBN Wall (SEQ09 / PLAN001)",
+          "fr": "4. Fresque Kodjo Akila sur le mur de l'OCBN (SEQ09 / PLAN001)"
+        },
+        "description": {
+          "en": "Kodjo and Akila's mural painted in the film on the OCBN wall.",
+          "fr": "Fresque Kodjo Akila, faite dans le film sur le mur de l'OCBN."
+        },
+        "image": "/images/projects/l-art-ou-la-rue/DECORS_SEQ09_PLAN001.png"
       }
     ]
   },
@@ -188,8 +197,8 @@
       "fr": "Bande Sonore 100% Béninoise & Identité Culturelle"
     },
     "description": {
-      "en": "Created by emerging Beninese musical talents, the original score roots the film in vibrant cultural authenticity. The centerpiece track 'Nudidé' ('drawing' in Fon language) channels the infectious, driving rhythm of Angélique Kidjo's iconic 'Agolo' — a celebratory musical explosion marking the exact instant Kodjo embraces his destiny as an artist.",
-      "fr": "Portée par de jeunes talents émergents de la scène musicale béninoise, la bande sonore ancre le film dans une réalité vivante et contemporaine. Le morceau phare « Nudidé » (« dessin » en langue fon) s'inspire du rythme entraînant d'« Agolo » d'Angélique Kidjo : une musique dansante et festive qui incarne l'instant précis où Kodjo révèle sa véritable nature de créateur."
+      "en": "100% Beninese soundtrack recorded in Benin. Carried by emerging talents from the Beninese music scene, the soundtrack anchors the film in a vibrant, contemporary reality. The flagship track 'Nudidé' ('drawing' in Fon) draws inspiration from the driving rhythm of Angélique Kidjo's 'Agolo': a danceable, festive music embodying the exact moment Kodjo reveals his true nature as a creator. End credits song: 'L'art ou la rue' (100% Beninese creation), written by Ange Jason de BERRY QUENUM and co-composed with Chemouel DOSSOU and Yanic TCHAOU.",
+      "fr": "Bande Sonore 100% enregistré au Bénin. Portée par de jeunes talents émergents de la scène musicale béninoise, la bande sonore ancre le film dans une réalité vivante et contemporaine. Le morceau phare « Nudidé » (« dessin » en langue fon) s'inspire du rythme entraînant d'« Agolo » d'Angélique Kidjo : une musique dansante et festive qui incarne l'instant précis où Kodjo révèle sa véritable nature de créateur. Générique de fin : « L'art ou la rue » (création 100% béninoise), écrit par Ange Jason de BERRY QUENUM, co-composé avec Chemouel DOSSOU, Yanic TCHAOU."
     }
   },
   "seriesSection": {
@@ -198,8 +207,8 @@
       "fr": "Du Court Métrage à la Série TV Internationale"
     },
     "concept": {
-      "en": "In Cotonou, four youth with buried talents survive in the streets. Each episode confronts a new dilemma, a fresh mural, and a choice between who they are and who they could become. Season 1 format: 26 episodes x 11 minutes (pairable in 22-min broadcast blocks, compatible with Canal+ and international streamers).",
-      "fr": "À Cotonou, quatre jeunes aux talents enfouis survivent dans la rue. Chaque épisode pose un nouveau dilemme, révèle une nouvelle fresque et un choix entre ce qu'ils sont et ce qu'ils pourraient devenir. Format Saison 1 : 26 épisodes x 11 minutes (diffusables en paires de 22 min, adaptées aux grilles de Canal+ et aux plateformes internationales)."
+      "en": "26 x 11 min • Canal+ — From Short Film to International TV Series. In Cotonou, three teenagers with buried talents survive in the street. Each episode poses a new dilemma, reveals new suspense between who they are and who they could become. We also discover other cities in Benin. Season 1 format: 26 episodes x 11 minutes (broadcastable in 22-min pairs, adapted to Canal+ schedules and international platforms).",
+      "fr": "26 x 11 min • Canal+ — Du Court Métrage à la Série TV Internationale. À Cotonou, trois jeunes ado enfouis survivent dans la rue. Chaque épisode pose un nouveau dilemme, révèle un nouveau suspense entre ce qu'ils sont et ce qu'ils pourraient devenir. Nous découvrons également d'autres villes du Bénin. Format Saison 1 : 26 épisodes x 11 minutes (diffusables en paires de 22 min, adaptées aux grilles de Canal+ et aux plateformes internationales)."
     }
   },
   "dreamTeam": {
@@ -214,45 +223,45 @@
     "image": "/images/projects/l-art-ou-la-rue/dream-team.webp",
     "members": [
       {
-        "name": "RODDY AGBO",
+        "name": "Raphaël CAKPO-HESSOU",
         "role": {
-          "en": "Co-director, Production Manager, Storyboard, Layout, 2D Animation, Clean-up & Compositing",
-          "fr": "Co-réalisateur, Chargé de production, Storyboard, Layout, Animation 2D, Clean-up & Compositing"
+          "en": "Co-director & Visual Artist",
+          "fr": "Co-réalisateur & Artiste visuel"
         }
       },
       {
-        "name": "BASSAM BACHABI",
+        "name": "Roddy AGBO",
         "role": {
-          "en": "Co-director, 2D Animator, 3D Fundamentals & Kodjo/Akila Universe",
-          "fr": "Co-réalisateur, Animateur 2D, Bases 3D & Univers de Kodjo et Akila"
+          "en": "Production Manager, Storyboard & 2D Animator",
+          "fr": "Chargé de production, Storyboard & Animateur 2D"
         }
       },
       {
-        "name": "RAPHAËL CAPKO-HESSOU",
-        "role": {
-          "en": "Co-director, Art Director, Character Designer & Animator",
-          "fr": "Co-réalisateur, Directeur artistique, Character Designer & Animateur"
-        }
-      },
-      {
-        "name": "PAMELA CHABLIS",
-        "role": {
-          "en": "Co-director, Background Artist & Visual Development",
-          "fr": "Co-réalisatrice, Artiste décors & Développement visuel"
-        }
-      },
-      {
-        "name": "NAWAL MAKOU",
-        "role": {
-          "en": "Co-director, Background Artist & Visual Development",
-          "fr": "Co-réalisatrice, Artiste décors & Développement visuel"
-        }
-      },
-      {
-        "name": "BODÉRIC MIGAN",
+        "name": "Bodéric MIGAN",
         "role": {
           "en": "Co-director & 2D Animator",
           "fr": "Co-réalisateur & Animateur 2D"
+        }
+      },
+      {
+        "name": "Pamela CHABLIS",
+        "role": {
+          "en": "Visual Development & Animator",
+          "fr": "Visual Development & Animatrice"
+        }
+      },
+      {
+        "name": "Nawal MAKOU",
+        "role": {
+          "en": "Background Artist & Animator",
+          "fr": "Artiste Décors & Animatrice"
+        }
+      },
+      {
+        "name": "Bassam BACHABI",
+        "role": {
+          "en": "Character Design & Animator",
+          "fr": "Character Designer & Animateur"
         }
       }
     ]
@@ -267,123 +276,111 @@
       "name": "Incub'IMA (Sèmè City & Gobelins Paris)"
     },
     {
-      "role": "Co-réalisation",
-      "name": "Roddy AGBO, Bassam Bachabi, Raphaël Capko-Hessou, Pamela Chablis, Nawal Makou, Bodéric Migan"
-    },
-    {
-      "role": "Storyboard",
-      "name": "Travail collectif des six co-réalisateurs"
-    },
-    {
       "role": "Chargé de production & Pipeline Kitsu",
       "name": "Roddy AGBO"
     },
     {
-      "role": "Direction artistique & Character Design",
-      "name": "Raphaël Capko-Hessou"
+      "role": "Équipe de réalisation (Dream Team)",
+      "name": "Raphaël Cakpo-Hessou, Roddy Agbo, Bodéric Migan, Pamela Chablis, Nawal Makou, Bassam Bachabi"
     },
     {
-      "role": "Décors artistiques & Développement visuel",
-      "name": "Pamela Chablis et Nawal Makou"
+      "role": "Clean-up",
+      "name": "Roddy AGBO, Nawal MAKOU, Bodéric MIGAN"
     },
     {
-      "role": "Animation, bases 3D & Univers de Kodjo et Akila",
-      "name": "Bassam Bachabi"
-    },
-    {
-      "role": "Animation 2D",
-      "name": "Roddy AGBO, Raphaël Capko-Hessou, Bassam Bachabi et Bodéric Migan"
-    },
-    {
-      "role": "Clean-up & Compositing",
-      "name": "Roddy AGBO"
+      "role": "Compositing",
+      "name": "Roddy AGBO, Pamela CHABLIS, Bassam BACHABI"
     },
     {
       "role": "Durée & Format",
-      "name": "8 min 17 s (8:17) — 99 plans — Animation traditionnelle 2D numérique (4K DCI)"
+      "name": "8 min 33 s — Animation traditionnelle 2D numérique (4K DCI)"
     },
     {
       "role": "Musique originale",
-      "name": "« Nudidé » (création 100% béninoise, hommage à Angélique Kidjo)"
+      "name": "« Nudidé » (création 100% béninoise, inspiré de Agolo de Angélique Kidjo)"
+    },
+    {
+      "role": "Générique de fin",
+      "name": "« L'art ou la rue » (création 100% béninoise) — Écrit par Ange Jason de BERRY QUENUM, co-composé avec Chemouel DOSSOU, Yanic TCHAOU"
     },
     {
       "role": "Série en développement",
-      "name": "26 épisodes x 11 min (Saison 1)"
+      "name": "26 x 11 min (Saison 1) • Canal+"
     }
   ],
   "images": [
     {
       "src": "/images/projects/l-art-ou-la-rue/cover.jpg",
       "alt": {
-        "en": "Official poster of L'Art ou la Rue",
-        "fr": "Affiche officielle de L'Art ou la Rue"
+        "en": "L'art ou la rue — Key visual featuring Kodjo, Kora and Kamal with animal masks at dusk",
+        "fr": "L'art ou la rue — Visuel clé officiel présentant Kodjo, Kora et Kamal masqués au crépuscule"
       },
-      "width": 2480,
-      "height": 3508,
+      "width": 1869,
+      "height": 1080,
       "caption": {
-        "en": "Official film poster — L'Art ou la Rue",
-        "fr": "Affiche officielle du film — L'Art ou la Rue"
+        "en": "Official Key Visual — Kodjo, Kora and Kamal at dusk overlooking Cotonou",
+        "fr": "Visuel officiel du court métrage — Kodjo, Kora et Kamal au crépuscule face à Cotonou"
       },
-      "ratio": "3:4"
+      "ratio": "16:9"
     },
     {
-      "src": "/images/projects/l-art-ou-la-rue/storyboard-board.jpg",
+      "src": "/images/projects/l-art-ou-la-rue/DECOR_SEQ03_PLAN001.png",
       "alt": {
-        "en": "Storyboard and color script mosaic of 36 key scenes",
-        "fr": "Planche complète de storyboard et color script (mosaïque de 36 plans clés)"
+        "en": "House background inspired by Haie Vive houses",
+        "fr": "Décor de la maison inspiré des maisons de la Haie Vive"
       },
       "width": 1920,
       "height": 1080,
       "caption": {
-        "en": "Complete 36-frame color script and storyboard progression",
-        "fr": "Découpage séquentiel et évolution chromatique en 36 plans clés"
+        "en": "Setting 1: House inspired by Haie Vive houses",
+        "fr": "Décor 1 : Maison inspirée des maisons de la Haie Vive"
       },
       "ratio": "16:9"
     },
     {
-      "src": "/images/projects/l-art-ou-la-rue/decor-cotonou-nuit.jpg",
+      "src": "/images/projects/l-art-ou-la-rue/DECOR_SEQ05_PLAN001.png",
       "alt": {
-        "en": "Nocturnal alley background in Cotonou — 3K heist setting",
-        "fr": "Décor de ruelle nocturne à Cotonou — Cadre du cambriolage des 3K"
+        "en": "Place de l'Amazone in Cotonou",
+        "fr": "La place de l'Amazone à Cotonou"
       },
-      "width": 1215,
-      "height": 684,
+      "width": 2552,
+      "height": 2888,
       "caption": {
-        "en": "Setting 1: Nocturnal Cotonou alleyway",
-        "fr": "Décor 1 : Ruelle nocturne de Cotonou"
+        "en": "Setting 2: Place de l'Amazone",
+        "fr": "Décor 2 : La place de l'Amazone"
       },
       "ratio": "16:9"
     },
     {
-      "src": "/images/projects/l-art-ou-la-rue/decor-fresque-akila.jpg",
+      "src": "/images/projects/l-art-ou-la-rue/DECOR_SEQ08_PLAN001.png",
       "alt": {
-        "en": "Monumental street art mural 'Nudidé' by Akila",
-        "fr": "Mur de la fresque monumentale « Nudidé » peinte par Akila"
+        "en": "Aerial view of the Topka bridges",
+        "fr": "Vue aérienne des ponts de Topka"
       },
-      "width": 1215,
-      "height": 684,
+      "width": 1920,
+      "height": 1080,
       "caption": {
-        "en": "Setting 2: The monumental street art mural 'Nudidé'",
-        "fr": "Décor 2 : La fresque murale monumentale « Nudidé »"
+        "en": "Setting 3: Aerial view of Topka bridges",
+        "fr": "Décor 3 : Vue aérienne des ponts de Topka"
       },
       "ratio": "16:9"
     },
     {
-      "src": "/images/projects/l-art-ou-la-rue/decor-ville-aerien.jpg",
+      "src": "/images/projects/l-art-ou-la-rue/DECORS_SEQ09_PLAN001.png",
       "alt": {
-        "en": "Panoramic dusk landscape of Cotonou city crossroads",
-        "fr": "Vue panoramique de Cotonou au crépuscule — Carrefour et toitures"
+        "en": "Kodjo and Akila mural on the OCBN wall",
+        "fr": "Fresque Kodjo Akila, faite dans le film sur le mur de l'OCBN"
       },
-      "width": 1215,
-      "height": 684,
+      "width": 2807,
+      "height": 1588,
       "caption": {
-        "en": "Setting 3: Panoramic view of Cotonou crossroads at sunset",
-        "fr": "Décor 3 : Panorama du carrefour de Cotonou au crépuscule"
+        "en": "Setting 4: Kodjo & Akila mural on the OCBN wall",
+        "fr": "Décor 4 : Fresque Kodjo Akila sur le mur de l'OCBN"
       },
       "ratio": "16:9"
     },
     {
-      "src": "/images/projects/l-art-ou-la-rue/dream-team.jpg",
+      "src": "/images/projects/l-art-ou-la-rue/dream-team.webp",
       "alt": {
         "en": "Dream Team — The six creators and directors of L'art ou la rue",
         "fr": "Dream Team — Les six réalisateurs et animateurs de L'art ou la rue"
@@ -399,9 +396,9 @@
   ],
   "videos": [
     {
-      "platform": "local",
-      "id": "/videos/projects/l-art-ou-la-rue/showreel.mp4",
-      "title": "L'Art ou la Rue — Teaser & Showreel d'Animation"
+      "platform": "youtube",
+      "id": "oXN0iohXRIU",
+      "title": "L'Art ou la Rue — Teaser Officiel"
     }
   ],
   "links": [],
@@ -412,9 +409,8 @@
       "fr": "L'art ou la rue — Court Métrage d'Animation & Pipeline Kitsu | Roddy AGBO"
     },
     "description": {
-      "en": "Collaborative 2D animated short film developed under Incub’IMA (Sèmè City & Gobelins Paris), co-directed by six creators. Roddy AGBO contributed to production, storyboard, animation, clean-up and compositing.",
-      "fr": "Court métrage d’animation 2D développé dans le cadre d’Incub’IMA (Sèmè City & Gobelins Paris), co-réalisé par six créateurs. Roddy AGBO a contribué à la production, au storyboard, à l’animation, au clean-up et au compositing."
+      "en": "Flagship 2D animated film created under Incub'IMA (Sèmè City & Gobelins Paris). Production management, Kitsu pipeline administration, storyboard, and 2D animation by Roddy AGBO.",
+      "fr": "Court métrage d'animation 2D phare réalisé dans le cadre d'Incub'IMA (Sèmè City & Gobelins Paris). Direction de production, pipeline Kitsu, storyboard et animation 2D par Roddy AGBO."
     }
-  },
-  "demoReelPath": "/assets/videos/demo-reel.mp4"
+  }
 }

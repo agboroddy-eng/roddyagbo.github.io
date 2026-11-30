@@ -2,7 +2,6 @@
 import type { Lang } from '../../i18n/ui';
 import { useTranslations } from '../../i18n/ui';
 import VideoFacade from '../VideoFacade.astro';
-import { assetUrl } from '../../utils/assets';
 
 interface Props {
   project: any;
@@ -55,10 +54,10 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
             muted 
             loop 
             playsinline 
-            poster={primaryImage ? assetUrl(primaryImage.src) : undefined}
+            poster={primaryImage ? primaryImage.src : undefined}
             class="local-video-player"
           >
-            <source src={assetUrl(primaryVideo.id)} type="video/mp4" />
+            <source src={primaryVideo.id} type="video/mp4" />
             {isFr ? "Votre navigateur ne supporte pas la lecture vidéo." : "Your browser does not support HTML5 video."}
           </video>
         </div>
@@ -66,7 +65,7 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
         <VideoFacade 
           platform={primaryVideo.platform} 
           id={primaryVideo.id} 
-          coverImage={primaryImage ? assetUrl(primaryImage.src) : undefined} 
+          coverImage={primaryImage ? primaryImage.src : undefined} 
           title={isFr ? project.title.fr : project.title.en} 
         />
       )
@@ -74,7 +73,7 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
       <div class="showreel-teaser-wrapper">
         <div class="showreel-hero-img-container">
           <img 
-            src={assetUrl(primaryImage.src)} 
+            src={primaryImage.src} 
             alt={isFr ? primaryImage.alt.fr : primaryImage.alt.en} 
             width={primaryImage.width} 
             height={primaryImage.height} 
@@ -84,7 +83,7 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
           <div class="showreel-overlay">
             <div class="showreel-badge">
               <span class="play-icon" aria-hidden="true">▶</span>
-              <span class="badge-text">{isFr ? "Showreel Teaser & Extraits" : "Showreel Teaser & Excerpts"}</span>
+              <span class="badge-text">{isFr ? "Teaser Officiel" : "Official Teaser"}</span>
               {specs && specs.duration && (
                 <span class="duration-pill">{isFr ? specs.duration.fr : specs.duration.en}</span>
               )}
@@ -101,14 +100,6 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
     ) : null}
   </div>
 
-  {project.demoReelPath && (
-    <aside class="video-slot-note">
-      <strong>{isFr ? 'Emplacement Demo Reel' : 'Demo Reel video slot'}</strong>
-      <p>{isFr ? 'Le lecteur actuel peut être remplacé par votre Demo Reel lorsque le montage sera terminé.' : 'The current player can be replaced with your Demo Reel when the edit is finished.'}</p>
-      <code>{project.demoReelPath}</code>
-    </aside>
-  )}
-
   <!-- Barre de caractéristiques techniques (Film Specs Bar) -->
   {specs && (
     <div class="specs-ribbon" aria-label={isFr ? "Caractéristiques du film" : "Film specifications"}>
@@ -117,12 +108,6 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
           <div class="spec-item">
             <span class="spec-label">{isFr ? "Durée" : "Duration"}</span>
             <span class="spec-value">{isFr ? specs.duration.fr : specs.duration.en}</span>
-          </div>
-        )}
-        {specs.plans && (
-          <div class="spec-item">
-            <span class="spec-label">{isFr ? "Plans" : "Shots"}</span>
-            <span class="spec-value">{isFr ? specs.plans.fr : specs.plans.en}</span>
           </div>
         )}
         {specs.technique && (
@@ -188,19 +173,6 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
     </aside>
   </div>
 
-  {project.links && project.links.length > 0 && (
-    <section class="project-links-section" aria-label={isFr ? 'Documents et liens' : 'Documents and links'}>
-      <h2 class="section-heading">{isFr ? 'Documents & Liens' : 'Documents & Links'}</h2>
-      <div class="project-links-list">
-        {project.links.map((link: any) => (
-          <a href={assetUrl(link.url)} class="project-document-link" target={link.url.endsWith('.pdf') ? '_blank' : undefined} rel={link.url.endsWith('.pdf') ? 'noopener' : undefined}>
-            {isFr ? link.label.fr : link.label.en} →
-          </a>
-        ))}
-      </div>
-    </section>
-  )}
-
   <!-- SECTION DÉDIÉE : PIPELINE KITSU (Direction de Production) -->
   {kitsu && (
     <section class="kitsu-section" id="pipeline-kitsu">
@@ -214,18 +186,15 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
         {kitsu.items.map((item: any) => (
           <div class="kitsu-card">
             <div class="kitsu-card-img-wrap">
-              <picture>
-                <source srcset={assetUrl(item.image.replace('.png', '.webp'))} type="image/webp" />
-                <img 
-                  src={assetUrl(item.image)} 
-                  alt={isFr ? item.title.fr : item.title.en} 
-                  loading="lazy" 
-                  width="1280" 
-                  height="720" 
-                  class="kitsu-card-img" 
-                  oncontextmenu="return false;"
-                />
-              </picture>
+              <img 
+                src={item.image} 
+                alt={isFr ? item.title.fr : item.title.en} 
+                loading="lazy" 
+                width="1280" 
+                height="720" 
+                class="kitsu-card-img" 
+                oncontextmenu="return false;"
+              />
               <span class="kitsu-tag">{isFr ? item.tag.fr : item.tag.en}</span>
             </div>
             <div class="kitsu-card-body">
@@ -248,18 +217,15 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
 
       <figure class="storyboard-figure">
         <div class="storyboard-img-container">
-          <picture>
-            <source srcset={assetUrl(storyboardSec.image.replace('.jpg', '.webp'))} type="image/webp" />
-            <img 
-              src={assetUrl(storyboardSec.image)} 
-              alt={isFr ? storyboardSec.title.fr : storyboardSec.title.en} 
-              loading="lazy" 
-              width="1920" 
-              height="1080" 
-              class="storyboard-img" 
-              oncontextmenu="return false;"
-            />
-          </picture>
+          <img 
+            src={storyboardSec.image} 
+            alt={isFr ? storyboardSec.title.fr : storyboardSec.title.en} 
+            loading="lazy" 
+            width="1920" 
+            height="1080" 
+            class="storyboard-img" 
+            oncontextmenu="return false;"
+          />
         </div>
         {storyboardSec.details && (
           <figcaption class="storyboard-caption">
@@ -282,18 +248,15 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
         {decorsSec.items.map((item: any) => (
           <div class="decor-card">
             <div class="decor-img-wrap">
-              <picture>
-                <source srcset={assetUrl(item.image.replace('.jpg', '.webp'))} type="image/webp" />
-                <img 
-                  src={assetUrl(item.image)} 
-                  alt={isFr ? item.title.fr : item.title.en} 
-                  loading="lazy" 
-                  width="1215" 
-                  height="684" 
-                  class="decor-img" 
-                  oncontextmenu="return false;"
-                />
-              </picture>
+              <img 
+                src={item.image} 
+                alt={isFr ? item.title.fr : item.title.en} 
+                loading="lazy" 
+                width="1215" 
+                height="684" 
+                class="decor-img" 
+                oncontextmenu="return false;"
+              />
             </div>
             <div class="decor-body">
               <h3 class="decor-title">{isFr ? item.title.fr : item.title.en}</h3>
@@ -311,7 +274,7 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
       <div class="features-dual-grid">
         {soundtrackSec && (
           <div class="feature-card soundtrack-card">
-            <span class="feature-badge">100% Bénin • Fon</span>
+            <span class="feature-badge">{isFr ? "100% Bénin" : "100% Benin"}</span>
             <h3 class="feature-card-title">{isFr ? soundtrackSec.title.fr : soundtrackSec.title.en}</h3>
             <p class="feature-card-text">{isFr ? soundtrackSec.description.fr : soundtrackSec.description.en}</p>
           </div>
@@ -339,18 +302,15 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
       <div class="dream-team-content">
         {dreamTeam.image && (
           <div class="dream-team-photo-wrap">
-            <picture>
-              <source srcset={assetUrl(dreamTeam.image.replace('.jpg', '.webp'))} type="image/webp" />
-              <img 
-                src={assetUrl(dreamTeam.image)} 
-                alt="Dream Team — L'Art ou la Rue" 
-                loading="lazy" 
-                width="1920" 
-                height="1379" 
-                class="dream-team-photo" 
-                oncontextmenu="return false;"
-              />
-            </picture>
+            <img 
+              src={dreamTeam.image} 
+              alt="Dream Team — L'Art ou la Rue" 
+              loading="lazy" 
+              width="1920" 
+              height="1379" 
+              class="dream-team-photo" 
+              oncontextmenu="return false;"
+            />
             <p class="dream-team-photo-caption">
               {isFr ? "L'équipe du film à Incub'IMA (Sèmè City & Gobelins Paris)" : "The film crew at Incub'IMA (Sèmè City & Gobelins Paris)"}
             </p>
@@ -378,7 +338,7 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
           <figure class="visual-figure">
             <div class="visual-img-container" style={`aspect-ratio: ${img.width} / ${img.height};`}>
               <img 
-                src={assetUrl(img.src)} 
+                src={img.src} 
                 alt={isFr ? img.alt.fr : img.alt.en} 
                 width={img.width} 
                 height={img.height} 
@@ -871,7 +831,7 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
 
   @media (min-width: 768px) {
     .decors-grid {
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(2, 1fr);
     }
   }
 
@@ -1076,19 +1036,4 @@ const visualsHeading = isFr ? "Plans clés & Extraits du film" : "Keyframes & Fi
     margin-top: 0.6rem;
     font-weight: 500;
   }
-
-  .video-slot-note,
-  .project-links-section {
-    margin: 2rem 0;
-    padding: 1.25rem 1.5rem;
-    background: #FFFFFF;
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-sm);
-  }
-
-  .video-slot-note p { margin: 0.5rem 0; color: var(--color-muted); }
-  .video-slot-note code { font-size: 0.82rem; color: var(--color-muted); }
-  .project-links-list { display: flex; flex-wrap: wrap; gap: 0.75rem; }
-  .project-document-link { display: inline-block; padding: 0.7rem 1rem; border: 1px solid var(--color-text); border-radius: var(--radius-sm); font-weight: 600; }
-
 </style>
